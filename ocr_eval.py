@@ -30,7 +30,7 @@ Không thấy trường nào thì để chuỗi rỗng."""
 split = sys.argv[1]
 n = int(sys.argv[2])
 model = sys.argv[3] if len(sys.argv) > 3 else "openrouter/free"
-root = Path("data") / split
+root = Path("data") / "sroie" / split
 out_path = Path(f"results_{split}.jsonl")
 
 

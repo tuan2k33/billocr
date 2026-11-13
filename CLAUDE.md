@@ -20,7 +20,7 @@ Không có test hay lint.
 
 - `main.py`: ví dụ chat tối thiểu.
 - `ocr_eval.py`: mỗi ảnh một request (ảnh resize tối đa 1600px, base64), parse JSON từ câu trả lời, so với `data/<split>/entities/<id>.txt`. Kết quả ghi nối tiếp vào `results_<split>.jsonl`, chạy lại sẽ bỏ qua ảnh đã có (xoá file này khi đổi prompt hoặc model để đo lại). Chấm: `date` và `total` khớp tuyệt đối sau chuẩn hóa, `company` và `address` khớp gần đúng (độ giống ≥ 0.9) vì nhãn SROIE có lỗi chính tả.
-- `data/`: SROIE2019 (`train` 626 ảnh, `test` 347 ảnh; mỗi split có `img/`, `entities/`, `box/`) cùng `layoutlm-base-uncased` đã fine-tune, hiện chưa dùng. Đã ignore khỏi git.
+- `data/sroie/` (`data` là symlink tới `~/.dev/data` dùng chung): SROIE2019 (`train` 626 ảnh, `test` 347 ảnh; mỗi split có `img/`, `entities/`, `box/`) cùng `layoutlm-base-uncased` đã fine-tune, hiện chưa dùng. Đã ignore khỏi git.
 - `free-models.md`: danh sách model free (chat, embedding, loại khác) lấy từ OpenRouter; thay đổi theo thời gian.
 
 ## Lưu ý
