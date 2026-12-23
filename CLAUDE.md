@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Lệnh
 
-Venv ở `.venv` (symlink tới `~/.dev/venvs/openrouter`, tạo bằng `/mnt/c/Dev/env/mkproj`). Cài gói: `uv pip install --python .venv/bin/python <gói>`.
+Venv ở `.venv` (symlink tới `~/.dev/venvs/openrouter`, tạo bằng `~/Dev/env/mkproj`). Cài gói: `uv pip install --python .venv/bin/python <gói>`.
 
 - Gọi thử một prompt: `.venv/bin/python main.py [model] [prompt]`
 - Đánh giá: `.venv/bin/python ocr_eval.py <train|test> <số ảnh> [model]`, ví dụ `ocr_eval.py test 20 nvidia/nemotron-3.5-super-vl:free`
