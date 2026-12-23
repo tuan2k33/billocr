@@ -1,10 +1,10 @@
-# CLAUDE.md
+@README.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Mục đích
 
-Ứng dụng LLM đọc ảnh hóa đơn (bill OCR) và trả JSON 4 trường `company`, `date`, `address`, `total`, đánh giá trên SROIE 2019. Gọi model qua OpenRouter (SDK `openai`, `base_url=https://openrouter.ai/api/v1`). Chỉ dùng model `:free`; key chỉ cho phép chi tiêu gần $0 nên model trả phí sẽ không chạy.
+Gọi model qua OpenRouter (SDK `openai`, `base_url=https://openrouter.ai/api/v1`). Chỉ dùng model `:free`; key chỉ cho phép chi tiêu gần $0 nên model trả phí sẽ không chạy.
 
 ## Lệnh
 

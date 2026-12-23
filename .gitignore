@@ -4,3 +4,5 @@ __pycache__/
 data
 results_*.jsonl
 free_models.md
+/weight
+/.trash
